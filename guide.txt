@@ -1,0 +1,13 @@
+cancer_risk_app/
+│
+├─ app/
+│   ├─ __init__.py
+│   ├─ config.py
+│   ├─ model.py
+│   ├─ routes.py
+│   ├─ templates/
+│   │    ├─ upload.html
+│   │    └─ results.html
+│
+├─ requirements.txt
+└─ run.py

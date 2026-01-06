@@ -1,0 +1,17 @@
+app/__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.env
+
+.git/
+.gitignore
+
+.ipynb_checkpoints/
+
+mlruns/
+prediction_outputs/
+
+.DS_Store
+Thumbs.db
